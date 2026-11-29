@@ -7,7 +7,7 @@ from langchain_groq import ChatGroq
 
 def get_llm():
     return ChatGroq(
-        model="openai/gpt-oss-120b",
+        model="llama-3.3-70b-versatile",
         temperature=0.3,
         groq_api_key=os.getenv("GROQ_API_KEY")
     )
